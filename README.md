@@ -20,7 +20,7 @@ Currently building my skills in Excel, SQL, and Power BI through hands-on projec
 Outside of data, I'm an avid reader and lifelong learner. I love asking questions, exploring ideas, and making sense of how things work.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
+<!--### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)-->
       
 ## 🔭 What I'm Currently Working On 
 

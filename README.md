@@ -23,7 +23,8 @@ Outside of data, I'm an avid reader and lifelong learner. I love asking question
 <!--### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)-->
       
 ## 🔭 What I'm Currently Working On 
-
+Building My Visibilty on Substack and Linkedin
+Building 
 <!-- Later Learning - **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
 - **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
 - **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.] -->
@@ -50,7 +51,7 @@ Outside of data, I'm an avid reader and lifelong learner. I love asking question
   <img src="https://skillicons.dev/icons?i=mysql,postgres,git,&theme=dark&perline=5" alt="Skill Icons" />
 </p>
 
-#### Programming <!-- Later Learning -->
+<!-- #### Programming <!-- Later Learning -->
 <!-- <p>
   <img src="https://skillicons.dev/icons?i=py,&theme=dark&perline=5" alt="Skill Icons" />
 </p> -->

@@ -24,9 +24,10 @@ Outside of data, I'm an avid reader and lifelong learner. I love asking question
       
 ## 🔭 What I'm Currently Working On 
 -Building an interactive Excel Sales Tracker Dashboard for small businesses
--Performing analysis on data for research
--Writing new articles on My Substack 
 
+-Performing analysis on data for research
+
+-Writing new articles on My Substack 
 
 <!-- Later Learning - **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
 - **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
